@@ -1,4 +1,4 @@
-name: Update artwork and deploy GitHub Pages
+name: Update LaunchBox assets and deploy GitHub Pages
 
 on:
   push:
@@ -18,10 +18,10 @@ concurrency:
 
 jobs:
   build-and-deploy:
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -33,23 +33,23 @@ jobs:
           python-version: '3.12'
       - name: Install scraper dependencies
         run: pip install requests beautifulsoup4
-      - name: Refresh LaunchBox artwork manifest
+      - name: Refresh LaunchBox media manifest
         run: python scripts/scrape_launchbox.py
-      - name: Commit updated artwork manifest
+      - name: Commit refreshed assets
         run: |
           if ! git diff --quiet -- assets.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add assets.json
-            git commit -m 'Update LaunchBox artwork manifest'
+            git commit -m 'Refresh LaunchBox media manifest'
             git push
           fi
-      - name: Configure Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Upload Pages artifact
+      - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
-      - name: Deploy to GitHub Pages
+      - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4
