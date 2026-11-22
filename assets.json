@@ -2,49 +2,355 @@
   "gba-1": {
     "boxArt": "https://images.launchbox-app.com//cf9d02cc-7805-461d-87df-44fd1caccd55.jpg",
     "titleScreen": "https://images.launchbox-app.com//87fadd0c-a1ac-4032-898b-dd534460e891.jpg",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2215"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2215",
+    "videoUrl": "https://www.youtube.com/watch?v=3yNG3sS1JR0"
+  },
+  "gba-2": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/8375",
+    "boxArt": "https://images.launchbox-app.com//e94bf16f-6fe9-4d75-9b2c-7ef14f73b74d.jpg",
+    "titleScreen": "https://images.launchbox-app.com//aa53d188-74d8-44fa-8fad-cebdf639d0a3.png",
+    "videoUrl": "https://www.youtube.com/watch?v=YQBQRcC20ks"
+  },
+  "gba-3": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/3321",
+    "boxArt": "https://images.launchbox-app.com//a60aefb6-37cb-4452-992a-5d83994e0e5e.jpg",
+    "titleScreen": "https://images.launchbox-app.com//dfaf95d7-c474-4356-8e6d-242c0f81c0c5.png",
+    "videoUrl": "https://www.youtube.com/watch?v=g4G2hRpVw8A"
   },
   "gba-4": {
     "boxArt": "https://images.launchbox-app.com//092ade21-3d45-456b-aa2f-85e39e3629f5.jpg",
     "titleScreen": "https://images.launchbox-app.com//538bee17-6060-4914-902d-1008b53af859.png",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/21625"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/21625",
+    "videoUrl": "https://www.youtube.com/watch?v=QwN2j_WJM-g"
+  },
+  "gba-5": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2224",
+    "boxArt": "https://images.launchbox-app.com//125dc36a-f385-46c8-86a0-46275d8dbfa7.jpg",
+    "titleScreen": "https://images.launchbox-app.com//e4bb31f7-13ab-42ec-9069-47907d68f99d.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=Csv_Ina41no"
+  },
+  "gba-6": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2226",
+    "boxArt": "https://images.launchbox-app.com//f57f6bee-86d7-43b9-ad13-4340d93ff927.png",
+    "titleScreen": "https://images.launchbox-app.com//fcd21e31-39a4-4ff6-be87-e45e43441a4c.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=zBGWLIb00Os"
+  },
+  "gba-7": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/13796",
+    "boxArt": "https://images.launchbox-app.com//f5c33584-24c8-45d2-87df-a3754b878297.jpg",
+    "titleScreen": "https://images.launchbox-app.com//ef521eb3-e490-448b-b452-e12a7820cfca.png"
+  },
+  "gba-8": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2227",
+    "boxArt": "https://images.launchbox-app.com//88da7e0b-2575-4946-bb1d-2c01ddfc69a6.png",
+    "titleScreen": "https://images.launchbox-app.com//d8e2ccee-3ebc-4b98-a9e3-8297552f878c.png",
+    "videoUrl": "https://www.youtube.com/watch?v=TuJtoaJnnxE"
+  },
+  "gba-9": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/3917",
+    "boxArt": "https://images.launchbox-app.com//61ea5da4-5ce8-48d6-87a0-672d3e9511bb.jpg",
+    "titleScreen": "https://images.launchbox-app.com//b96e7be3-d989-4ef8-bc4e-5d2efab47228.png",
+    "videoUrl": "https://www.youtube.com/watch?v=ptpAXpQukp0"
+  },
+  "gba-10": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/170123",
+    "boxArt": "https://images.launchbox-app.com//9bc5c322-6afe-4a38-8b1c-d48571d6eb28.png"
+  },
+  "snes-1": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/131",
+    "boxArt": "https://images.launchbox-app.com//7d9b19ff-6ba3-47de-8aa7-308ba55a8078.jpg",
+    "titleScreen": "https://images.launchbox-app.com//73924220-6ef7-434d-b3e1-01dd0782f4bd.png",
+    "videoUrl": "https://www.youtube.com/watch?v=OWQP9YUrUF4"
+  },
+  "snes-2": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/1278",
+    "boxArt": "https://images.launchbox-app.com//03f813e5-83ba-4768-b8fa-74f0c7310b4a.jpg",
+    "titleScreen": "https://images.launchbox-app.com//e4488a22-27d8-44da-9977-af70e02a1bbe.png",
+    "videoUrl": "https://www.youtube.com/watch?v=ljHLb2rr3YM"
+  },
+  "snes-3": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/127",
+    "boxArt": "https://images.launchbox-app.com//a66b348d-9d47-4106-a848-f03394498dc8.png",
+    "titleScreen": "https://images.launchbox-app.com//6b413d7d-839b-4562-975e-a5bfcf66bfe6.png",
+    "videoUrl": "https://www.youtube.com/watch?v=AUTQBeS4l08"
+  },
+  "snes-4": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/38",
+    "boxArt": "https://images.launchbox-app.com//72337df4-f0fe-44f3-9b5d-993f9f2af836.png",
+    "titleScreen": "https://images.launchbox-app.com//ff124943-3d9d-4686-b446-8c73f63f6acb.png",
+    "videoUrl": "https://www.youtube.com/watch?v=VW2MX2-AYkY"
+  },
+  "snes-5": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/3040",
+    "boxArt": "https://images.launchbox-app.com//f2cf0438-ad8f-48b3-8a73-2cf4ecce7d5f.jpg",
+    "titleScreen": "https://images.launchbox-app.com//209d0b9a-c7af-439e-bdc7-df961aaa5168.png",
+    "videoUrl": "https://www.youtube.com/watch?v=Fy8itbjoBG0"
+  },
+  "snes-6": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2715",
+    "boxArt": "https://images.launchbox-app.com//590fed4a-baa0-4eb9-9751-9a665f4451f5.jpg",
+    "titleScreen": "https://images.launchbox-app.com//bd0e7707-2da8-45b5-9c8b-babdd8ec218e.png",
+    "videoUrl": "https://www.youtube.com/watch?v=jC7pckS9-Xk"
+  },
+  "snes-7": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/179",
+    "boxArt": "https://images.launchbox-app.com//6f2e802f-823b-4fa4-8517-341d84f4c872.png",
+    "titleScreen": "https://images.launchbox-app.com//56a0c416-4510-430a-af68-a1c14c4f7964.png",
+    "videoUrl": "https://www.youtube.com/watch?v=Rivdr8Uz9tM"
+  },
+  "snes-8": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/6082",
+    "boxArt": "https://images.launchbox-app.com//c08f28f3-cdea-4584-9657-b21934d183fd.jpg",
+    "titleScreen": "https://images.launchbox-app.com//d79308bf-bd50-4dd4-b9c1-a504121ec15a.png",
+    "videoUrl": "https://www.youtube.com/watch?v=ZFWa5Xhr9Hw"
+  },
+  "snes-9": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2514",
+    "boxArt": "https://images.launchbox-app.com//7a2957b4-e7b0-4a32-9a90-be8b2de23a4b.jpg",
+    "titleScreen": "https://images.launchbox-app.com//bbb69d76-2719-4170-8864-27861cbd699c.png",
+    "videoUrl": "https://www.youtube.com/watch?v=sGHVCTLTk7U"
+  },
+  "snes-10": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/3385",
+    "boxArt": "https://images.launchbox-app.com//dd2eaff7-b114-4783-9304-216e9f09efd0.jpg",
+    "titleScreen": "https://images.launchbox-app.com//c7fad69f-5423-465e-a5dc-f7a8b691030a.png",
+    "videoUrl": "https://www.youtube.com/watch?v=WXNmZb2U3SY"
+  },
+  "gb-1": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/8377",
+    "boxArt": "https://images.launchbox-app.com//6d1e4825-7936-4c4c-9920-97d20d69cf0c.jpg",
+    "titleScreen": "https://images.launchbox-app.com//bfb90c39-7239-47d1-b07a-dff18ec28eac.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=KmzZZZODVrU"
+  },
+  "gb-2": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/1656",
+    "boxArt": "https://images.launchbox-app.com//68a032b4-424d-44b5-991b-1d78b8094d84.jpg",
+    "titleScreen": "https://images.launchbox-app.com//2e9c089f-8107-4e86-8db8-8eec1325c97a.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=gZm5cXRShO4"
+  },
+  "gb-3": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2240",
+    "boxArt": "https://images.launchbox-app.com//d5529eed-8b6f-44be-960a-06f43c7c4d54.png",
+    "titleScreen": "https://images.launchbox-app.com//17ee36e7-4e93-41b7-aceb-e852af830f21.png",
+    "videoUrl": "https://www.youtube.com/watch?v=y8DIHcQi5sE"
+  },
+  "gb-4": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/8331",
+    "boxArt": "https://images.launchbox-app.com//cfa8eadf-e867-4eb0-8fda-defc80f697d0.jpg",
+    "titleScreen": "https://images.launchbox-app.com//23798672-9371-47ab-8ced-42b4b7479d48.png",
+    "videoUrl": "https://www.youtube.com/watch?v=BqsuRHAuYMY"
+  },
+  "gb-5": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/8303",
+    "boxArt": "https://images.launchbox-app.com//8345d13c-6ec2-4d99-83df-baaf4eb2f237.jpg",
+    "titleScreen": "https://images.launchbox-app.com//86ba23fa-9b3a-4494-9948-ec639f70f0b5.png",
+    "videoUrl": "https://www.youtube.com/watch?v=93eQpyDGn0c"
+  },
+  "gb-6": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/3014",
+    "boxArt": "https://images.launchbox-app.com//8df08fbb-59cc-4814-b27c-338a024fef5e.jpg",
+    "titleScreen": "https://images.launchbox-app.com//f86cd2f1-7a41-4358-b5f9-a31f364883bc.png",
+    "videoUrl": "https://www.youtube.com/watch?v=D8G0mVmvxdo"
+  },
+  "gb-7": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2737",
+    "boxArt": "https://images.launchbox-app.com//5c899f6c-629f-480c-bb7f-41ca3ba4d9d7.jpg",
+    "titleScreen": "https://images.launchbox-app.com//b533d638-ad3e-44b4-b18b-533988f4dbe5.png",
+    "videoUrl": "https://www.youtube.com/watch?v=XHmo9pmFDtk"
+  },
+  "gb-8": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/21925",
+    "boxArt": "https://images.launchbox-app.com//8916effe-d648-4731-b3b1-a98808a27d48.png",
+    "titleScreen": "https://images.launchbox-app.com//822dff9b-a547-436e-aa9f-dcf4622ea473.jpg"
+  },
+  "gb-9": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/8466",
+    "boxArt": "https://images.launchbox-app.com//afc8058a-84e5-4bc1-a329-8cccbde4295c.jpg",
+    "titleScreen": "https://images.launchbox-app.com//3f20f4b5-7c5d-43c2-bd5d-0c9b163e3b3d.png",
+    "videoUrl": "https://www.youtube.com/watch?v=q3PmcCrgQgA"
+  },
+  "gb-10": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/8293",
+    "boxArt": "https://images.launchbox-app.com//1d4819af-5b8d-47b4-9012-24fe31428893.jpg",
+    "titleScreen": "https://images.launchbox-app.com//ae8be67a-aba4-4b09-9125-3540959ecc56.png"
+  },
+  "gen-1": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/58429",
+    "boxArt": "https://images.launchbox-app.com//6c622821-a4f1-4a0c-9e04-8460ebf2f934.png",
+    "titleScreen": "https://images.launchbox-app.com//ecb06c44-6bbd-4526-943a-7072678dfec1.png",
+    "videoUrl": "https://www.youtube.com/watch?v=xMJyL9SBgO8"
+  },
+  "gen-2": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/13600",
+    "boxArt": "https://images.launchbox-app.com//13a20f91-e9ed-49ac-8704-063acaa4c678.jpg",
+    "titleScreen": "https://images.launchbox-app.com//acf69109-a8b2-4740-8c72-b0282e368a1d.png",
+    "videoUrl": "https://www.youtube.com/watch?v=GmFUULocmVM"
+  },
+  "gen-3": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/4124",
+    "boxArt": "https://images.launchbox-app.com//7ff4ac12-07b4-4676-82fa-1da5d488931b.jpg",
+    "titleScreen": "https://images.launchbox-app.com//f4dd52d4-b895-48b5-9740-272ba5605926.png",
+    "videoUrl": "https://www.youtube.com/watch?v=NS2L2Jus0uE"
+  },
+  "gen-4": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2156",
+    "boxArt": "https://images.launchbox-app.com//4f35b037-e216-4997-8dda-ee5647d0c531.jpg",
+    "titleScreen": "https://images.launchbox-app.com//a79ff0ec-2ef6-4c58-869a-17289c24c8c5.png",
+    "videoUrl": "https://www.youtube.com/watch?v=M2ZKPiwo2J4"
+  },
+  "gen-5": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/692",
+    "boxArt": "https://images.launchbox-app.com//010149b3-b238-4cf9-8f73-562c53bccf69.jpg",
+    "titleScreen": "https://images.launchbox-app.com//960002b9-b04e-45ad-b12a-226c9375d4ee.png",
+    "videoUrl": "https://www.youtube.com/watch?v=sGdm7hoDUNI"
+  },
+  "gen-6": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/112",
+    "boxArt": "https://images.launchbox-app.com//bff48bf3-d83c-4e33-aae1-29bd0df13064.jpg",
+    "titleScreen": "https://images.launchbox-app.com//47e8af4b-e6d5-44f8-9a92-00563de8e205.png",
+    "videoUrl": "https://www.youtube.com/watch?v=j40z88gc6aA"
+  },
+  "gen-7": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/134",
+    "boxArt": "https://images.launchbox-app.com//26952bdd-2aaf-4eaa-b798-81318d24157c.jpg",
+    "titleScreen": "https://images.launchbox-app.com//4c5c1890-3aef-453d-9caf-07f0c60ea840.png",
+    "videoUrl": "https://www.youtube.com/watch?v=gHiuzWbSd98"
+  },
+  "gen-8": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/613",
+    "boxArt": "https://images.launchbox-app.com//9be20966-5421-4a75-a1d9-1c6bec215e90.jpg",
+    "titleScreen": "https://images.launchbox-app.com//34cc04c4-4d16-48e8-8e25-18848c803cd8.png",
+    "videoUrl": "https://www.youtube.com/watch?v=S9SmdoMjWWg"
+  },
+  "gen-9": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/2171",
+    "boxArt": "https://images.launchbox-app.com//12b1aadc-ba60-4a83-9424-5b95349bbb4d.jpg",
+    "titleScreen": "https://images.launchbox-app.com//165545d4-772e-430e-8bf6-ee9366b7adf5.png",
+    "videoUrl": "https://www.youtube.com/watch?v=29TaGhYZZlA"
+  },
+  "gen-10": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/671",
+    "boxArt": "https://images.launchbox-app.com//fc77eed1-5460-4c1b-b6cb-cff1c4ac35fb.jpg",
+    "titleScreen": "https://images.launchbox-app.com//efcb37ba-f38c-4c06-abfc-c4db89fd8bf3.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=-fd5wRZ7hP8"
+  },
+  "nes-1": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/109",
+    "boxArt": "https://images.launchbox-app.com//772fa6fd-1fed-41a9-9bc9-1304ec6611e5.jpg",
+    "titleScreen": "https://images.launchbox-app.com//febb8eb5-f006-47ee-9588-1553724c4cd1.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=H1Ui3ZDX9MI"
+  },
+  "nes-2": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/118",
+    "boxArt": "https://images.launchbox-app.com//fb979efc-000d-467c-bd1e-2ad64ef7154c.jpg",
+    "titleScreen": "https://images.launchbox-app.com//bb03d164-31a9-4543-8c92-0d5fa7ac1965.png",
+    "videoUrl": "https://www.youtube.com/watch?v=LyU-mKTAauk"
+  },
+  "nes-3": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/1241",
+    "boxArt": "https://images.launchbox-app.com//776785ad-c738-4ebd-ad9d-7a5d4524c938.jpg",
+    "titleScreen": "https://images.launchbox-app.com//333e9165-affe-4a5b-a53d-75e825a020ba.png",
+    "videoUrl": "https://www.youtube.com/watch?v=jUUm2NLq5l4"
+  },
+  "nes-4": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/1214",
+    "boxArt": "https://images.launchbox-app.com//af4df31b-0bef-4218-b4ca-f6d191d8290d.jpg",
+    "titleScreen": "https://images.launchbox-app.com//8f6de7db-be85-4336-8225-6ab9f6dd088d.png",
+    "videoUrl": "https://www.youtube.com/watch?v=xEOBfun_XPg"
+  },
+  "nes-5": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/7520",
+    "boxArt": "https://images.launchbox-app.com//31c7f861-8992-468c-afdb-0772252eec65.jpg",
+    "titleScreen": "https://images.launchbox-app.com//ccba2933-ac3f-4e10-8556-0171a0d60bd0.png",
+    "videoUrl": "https://www.youtube.com/watch?v=xlj1RN96vrE"
+  },
+  "nes-6": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/993",
+    "boxArt": "https://images.launchbox-app.com//36ed143a-80fe-4aaf-bd5d-a7f4c16ca77e.jpg",
+    "titleScreen": "https://images.launchbox-app.com//2fc04e62-34e9-4fa0-b753-5bd72d74f57b.png",
+    "videoUrl": "https://www.youtube.com/watch?v=FDj-wouTTF8"
+  },
+  "nes-7": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/310",
+    "boxArt": "https://images.launchbox-app.com//9e0d2b4c-e43f-43cc-a94e-53d92f0c4bc1.jpg",
+    "titleScreen": "https://images.launchbox-app.com//91823bc3-7660-4929-a963-3810cb60b624.png",
+    "videoUrl": "https://www.youtube.com/watch?v=xUU4Jfj9Gjs"
+  },
+  "nes-8": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/326",
+    "boxArt": "https://images.launchbox-app.com//5376ab99-2535-4bbb-b4fc-18f53c03435a.jpg",
+    "titleScreen": "https://images.launchbox-app.com//0fb40711-8660-4f9f-8e85-1be08236b730.png",
+    "videoUrl": "https://www.youtube.com/watch?v=IHXdtKEHDNU"
+  },
+  "nes-9": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/1773",
+    "boxArt": "https://images.launchbox-app.com//68702b97-608b-42e1-95ef-384525dc6707.jpg",
+    "titleScreen": "https://images.launchbox-app.com//7dac3d8d-0a28-4692-bc75-b6465b54961d.png",
+    "videoUrl": "https://www.youtube.com/watch?v=pBtt3NTsLxMv"
+  },
+  "nes-10": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/1532",
+    "boxArt": "https://images.launchbox-app.com//fe701ae8-26ab-4bd1-8f4d-d7bcc5ae727a.jpg",
+    "titleScreen": "https://images.launchbox-app.com//b1a34d35-035d-4020-9c9a-11259f75a407.png",
+    "videoUrl": "https://www.youtube.com/watch?v=BMpZznee74I"
   },
   "ps1-1": {
     "boxArt": "https://images.launchbox-app.com//f6eece85-fe0d-492d-8dd3-08b82ff4d4c9.jpg",
     "titleScreen": "https://images.launchbox-app.com//04231b15-0a1d-4d63-b5d5-9df08b79ed40.jpg",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/5402"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/5402",
+    "videoUrl": "https://www.youtube.com/watch?v=L_E1nrbtQEE"
   },
   "ps1-2": {
     "boxArt": "https://images.launchbox-app.com//fc513f88-d3c4-4663-9ad4-bfcc57084e94.png",
     "titleScreen": "https://images.launchbox-app.com//938ca0d9-039d-48d8-b36c-90d4c1d13c8b.png",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/4730"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/4730",
+    "videoUrl": "https://www.youtube.com/watch?v=DoCmdGpa6Kw"
   },
   "ps1-3": {
     "videoUrl": "https://www.youtube.com/watch?v=LPAnYGGWaBw",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/977"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/977",
+    "boxArt": "https://images.launchbox-app.com//6fcd8fad-b051-4a01-a75f-31967d149129.png",
+    "titleScreen": "https://images.launchbox-app.com//f1e71e95-d455-4782-81eb-e542faefb403.png"
   },
   "ps1-4": {
     "videoUrl": "https://www.youtube.com/watch?v=ZNO9AaJ7I_4",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/11115"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/11115",
+    "boxArt": "https://images.launchbox-app.com//797bcf64-7c79-4a76-ab4c-334d5d4f043f.png",
+    "titleScreen": "https://images.launchbox-app.com//2d332fa7-4953-4ce5-9328-e3d70c43ed07.jpg"
   },
   "ps1-5": {
     "videoUrl": "https://www.youtube.com/watch?v=0aspNlpszGE",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/4732"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/4732",
+    "boxArt": "https://images.launchbox-app.com//79b500b8-f9de-458d-93c2-019a6eff6e6c.jpg",
+    "titleScreen": "https://images.launchbox-app.com//9b1677bc-d379-4b9d-86ae-9f1d8d83ffc1.jpg"
   },
   "ps1-6": {
-    "videoUrl": "https://youtu.be/D5ANesNe4XU",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/7970"
+    "videoUrl": "https://www.youtube.com/watch?v=D5ANesNe4XU",
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/7970",
+    "boxArt": "https://images.launchbox-app.com//43b28c2e-b722-4cbd-b6d6-26acecf1a8cc.jpg",
+    "titleScreen": "https://images.launchbox-app.com//1ddcb938-9491-44f4-9cad-cea09289cd6e.png"
   },
   "ps1-7": {
     "videoUrl": "https://www.youtube.com/watch?v=snhAhxBuHM0",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/9484"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/9484",
+    "boxArt": "https://images.launchbox-app.com//380b0649-5322-49bd-aa5e-549691e6fb9b.jpg",
+    "titleScreen": "https://images.launchbox-app.com//c93ca923-76c5-4456-b99c-5f0a1333424b.png"
   },
   "ps1-8": {
     "videoUrl": "https://www.youtube.com/watch?v=QUmG0Ckx92c",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/11271"
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/11271",
+    "boxArt": "https://images.launchbox-app.com//e7766856-98b6-4fa9-9fb7-bf0b430d085b.jpg",
+    "titleScreen": "https://images.launchbox-app.com//628b3b85-2dac-4b94-b278-305b8db744fd.png"
+  },
+  "ps1-9": {
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/26117",
+    "boxArt": "https://images.launchbox-app.com//a72b4506-b2e4-45ea-acb6-feb7fc9a3b06.jpg",
+    "titleScreen": "https://images.launchbox-app.com//b71ce843-65b6-46e0-9391-a0a734660c7e.png"
   },
   "ps1-10": {
-    "videoUrl": "http://www.youtube.com/watch?v=mGZFr2wga24",
-    "gamePage": "https://gamesdb.launchbox-app.com/games/details/29897"
+    "videoUrl": "https://www.youtube.com/watch?v=mGZFr2wga24",
+    "gamePage": "https://gamesdb.launchbox-app.com/games/details/29897",
+    "boxArt": "https://images.launchbox-app.com//2a6a88bc-7b0e-47f6-a59b-051caf06070e.jpg",
+    "titleScreen": "https://images.launchbox-app.com//5148fca4-a33a-4bf1-8f01-34537a1ebbda.jpg"
   }
 }
