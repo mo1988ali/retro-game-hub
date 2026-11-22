@@ -1,18 +1,27 @@
-# Retro Game Hub
+# Retro Game Hub — GitHub Pages package
 
-A static GitHub Pages version of the 60-game retro hub. The site uses `games.json` as its game list and `assets.json` as a cached LaunchBox artwork manifest.
+This package contains your 60-game Retro Game Hub, the corrected LaunchBox database IDs from your supplied `index.html`, a cached media manifest, and a GitHub Actions workflow.
 
-## Deploy
+## Install on GitHub
 
-1. Upload the contents of this folder to the root of `mo1988ali/retro-game-hub` on the `main` branch.
-2. In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
-3. Open the **Actions** tab and run **Update artwork and deploy GitHub Pages** (or wait for the push-triggered run).
-4. Once the workflow succeeds, the Pages URL appears in the deployment summary. For this repository it should be `https://mo1988ali.github.io/retro-game-hub/`.
+1. Download and unzip this package.
+2. Upload the **contents** of the `retro-game-hub` folder to the root of `mo1988ali/retro-game-hub` on the `main` branch (including the hidden `.github` folder and `.nojekyll`).
+3. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
+4. Open **Actions** and run **Update LaunchBox assets and deploy GitHub Pages**, or let the push-triggered workflow run.
+5. Open the workflow run and check that both the scraper and Pages deployment steps succeed.
 
-The workflow also refreshes the artwork manifest every Monday. You can trigger it manually from Actions → Update artwork and deploy GitHub Pages → Run workflow.
+Expected Pages address: https://mo1988ali.github.io/retro-game-hub/
 
-## Artwork lookup notes
+## How media is handled
 
-The browser never guesses image URLs from LaunchBox database IDs. `scripts/scrape_launchbox.py` searches public LaunchBox game pages and extracts URLs only when it can identify the image type. It uses the LaunchBox image labels **Box - Front** and **Screenshot - Game Title** (the latter is LaunchBox's title-screen category). LaunchBox's website is not a documented public API, so markup changes or ambiguous game matches can cause some images to remain blank; those can be added manually in the Settings panel. The script preserves prior successful results if a later scrape misses a game.
+- `games.json` contains all 60 games and their corrected database IDs.
+- `assets.json` begins with the four image pairs and seven video URLs you personally confirmed from the matching LaunchBox game pages.
+- `scripts/scrape_launchbox.py` visits each exact LaunchBox game-details URL using its database ID. It does not search by title or fabricate image URLs. It only accepts image URLs from `images.launchbox-app.com` when associated with a recognizable media label, and it reads YouTube links only when associated with the LaunchBox **Video URL** field.
+- Existing verified assets are retained if LaunchBox is temporarily unavailable or the page markup changes. Missing assets remain blank rather than being replaced with guessed links.
+- The workflow refreshes assets weekly and can also be run manually.
 
-Manual URLs entered in the site take priority over scraped URLs. The original per-game database IDs are retained for the View Hub links, but are not used to fabricate image URLs.
+LaunchBox's public website is not a documented API, and I could not test live page extraction from this environment. The workflow is therefore designed to fail safely: the confirmed URLs stay in the manifest, and unrecognized media is left empty. Check the first Actions run's scraper log; if LaunchBox changes its page markup, the extraction selectors may need adjusting.
+
+## Important browser-data change
+
+The page now uses a new localStorage key (`ibraheem_games_db_v4`). This prevents old saved v3 game records from overriding the corrected database IDs. Any old v3 customizations remain in the browser but are no longer used by this version.
