@@ -172,7 +172,8 @@
   "gb-10": {
     "gamePage": "https://gamesdb.launchbox-app.com/games/details/8293",
     "boxArt": "https://images.launchbox-app.com//1d4819af-5b8d-47b4-9012-24fe31428893.jpg",
-    "titleScreen": "https://images.launchbox-app.com//ae8be67a-aba4-4b09-9125-3540959ecc56.png"
+    "titleScreen": "https://images.launchbox-app.com//ae8be67a-aba4-4b09-9125-3540959ecc56.png",
+    "videoUrl": "https://www.youtube.com/watch?v=Lf4bIE4LFow"
   },
   "gen-1": {
     "gamePage": "https://gamesdb.launchbox-app.com/games/details/58429",
